@@ -11,6 +11,7 @@ export default function DashboardScreen({ navigation }) {
   const { transactions, balance, income, expenses, currency, userName } =
     useApp();
   const s = currency.symbol;
+  const displayName = (userName || "").trim() || "Guest User";
   const recent = [...transactions]
     .sort((a, b) => new Date(b.date) - new Date(a.date))
     .slice(0, 5);
