@@ -35,6 +35,33 @@ React Native, Expo, React Navigation (stack + bottom tabs), Context API, React H
 - Currency selection and profile name
 - Data persists after closing the app
 
-## Screenshots and Screen Recording
+## Validation
 
-[View screenshots and demo video](https://drive.google.com/drive/folders/1MtHrj0va9UmyWx3Zdg1tFPtFGE8f4dnW?usp=drive_link)
+- Title, type, category and date are required.
+  -Amount must be a valid number greater than 0 (for example`1500` or `12.50`). Values like `12abc` or `1000` are rejected.
+
+  -Future dates are blocked
+
+- Error messages clear as soon as you start typing in the field.
+
+## Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.jpg)
+
+### Add Transaction
+
+![Add Transaction](screenshots/add-transaction.jpg)
+
+### History
+
+![History](screenshots/history.jpg)
+
+### Profile
+
+![Profile](screenshots/profile.jpg)
+
+## Screen Recording
+
+[Watch the demo video](https://drive.google.com/drive/folders/1MtHrj0va9UmyWx3Zdg1tFPtFGE8f4dnW?usp=drive_link)
