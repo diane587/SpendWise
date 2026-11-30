@@ -29,7 +29,9 @@ export const categories = {
 export const formatMoney = (n, symbol) => {
   const num = Number(n) || 0;
   const sign = num < 0 ? "-" : "";
-  const body = Math;.abs(num).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  const body = Math.abs(num)
+    .toFixed(2)
+    .replace(/\B(?=(\d{3})+(?!\d))/g, ",");
   return `${sign}${symbol}${body}`;
 };
 export const formatDate = (iso) =>
